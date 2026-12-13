@@ -29,7 +29,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/hanzoai/pubsub-go/internal/parser"
+	"hanzo.ai/pubsub-go/internal/parser"
 	"github.com/nats-io/nuid"
 )
 

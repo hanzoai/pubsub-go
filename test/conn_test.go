@@ -35,7 +35,7 @@ import (
 	"github.com/nats-io/nats-server/v2/server"
 	"github.com/nats-io/nats-server/v2/test"
 
-	"github.com/hanzoai/pubsub-go"
+	"hanzo.ai/pubsub-go"
 )
 
 func TestDefaultConnection(t *testing.T) {

@@ -28,7 +28,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/pubsub-go"
+	"hanzo.ai/pubsub-go"
 )
 
 // This function returns the number of go routines ensuring

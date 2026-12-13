@@ -26,7 +26,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/pubsub-go"
+	"hanzo.ai/pubsub-go"
 )
 
 func TestNoRaceObjectContextOpt(t *testing.T) {

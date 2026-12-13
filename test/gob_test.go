@@ -17,7 +17,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/hanzoai/pubsub-go"
+	"hanzo.ai/pubsub-go"
 )
 
 //lint:file-ignore SA1019 Ignore deprecation warnings for EncodedConn

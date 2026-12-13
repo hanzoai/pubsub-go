@@ -23,7 +23,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/pubsub-go"
+	"hanzo.ai/pubsub-go"
 )
 
 func TestSubscribeIterator(t *testing.T) {

@@ -19,10 +19,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/pubsub-go"
+	"hanzo.ai/pubsub-go"
 
-	"github.com/hanzoai/pubsub-go/encoders/protobuf"
-	pb "github.com/hanzoai/pubsub-go/encoders/protobuf/testdata"
+	"hanzo.ai/pubsub-go/encoders/protobuf"
+	pb "hanzo.ai/pubsub-go/encoders/protobuf/testdata"
 )
 
 //lint:file-ignore SA1019 Ignore deprecation warnings for EncodedConn

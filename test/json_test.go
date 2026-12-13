@@ -18,8 +18,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/pubsub-go"
-	"github.com/hanzoai/pubsub-go/encoders/builtin"
+	"hanzo.ai/pubsub-go"
+	"hanzo.ai/pubsub-go/encoders/builtin"
 )
 
 //lint:file-ignore SA1019 Ignore deprecation warnings for EncodedConn

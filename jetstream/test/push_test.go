@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/pubsub-go"
-	"github.com/hanzoai/pubsub-go/jetstream"
+	"hanzo.ai/pubsub-go"
+	"hanzo.ai/pubsub-go/jetstream"
 )
 
 func TestPushConsumerConsume(t *testing.T) {

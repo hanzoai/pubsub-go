@@ -21,7 +21,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/hanzoai/pubsub-go/internal/syncx"
+	"hanzo.ai/pubsub-go/internal/syncx"
 	"github.com/nats-io/nuid"
 )
 
