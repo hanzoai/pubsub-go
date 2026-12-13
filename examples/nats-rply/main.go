@@ -20,7 +20,7 @@ import (
 	"os/signal"
 	"time"
 
-	"github.com/hanzoai/pubsub-go"
+	"hanzo.ai/pubsub-go"
 )
 
 // NOTE: Can test with demo servers.

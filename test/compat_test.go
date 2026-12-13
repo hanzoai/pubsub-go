@@ -27,9 +27,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/pubsub-go"
-	"github.com/hanzoai/pubsub-go/jetstream"
-	"github.com/hanzoai/pubsub-go/micro"
+	"hanzo.ai/pubsub-go"
+	"hanzo.ai/pubsub-go/jetstream"
+	"hanzo.ai/pubsub-go/micro"
 )
 
 type objectStepConfig[T any] struct {

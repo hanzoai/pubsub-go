@@ -20,7 +20,7 @@ import (
 	"fmt"
 	"maps"
 
-	"github.com/hanzoai/pubsub-go"
+	"hanzo.ai/pubsub-go"
 )
 
 type (

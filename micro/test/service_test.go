@@ -28,8 +28,8 @@ import (
 
 	"github.com/nats-io/nats-server/v2/server"
 
-	"github.com/hanzoai/pubsub-go"
-	"github.com/hanzoai/pubsub-go/micro"
+	"hanzo.ai/pubsub-go"
+	"hanzo.ai/pubsub-go/micro"
 
 	natsserver "github.com/nats-io/nats-server/v2/test"
 )

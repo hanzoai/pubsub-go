@@ -25,7 +25,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/pubsub-go"
+	"hanzo.ai/pubsub-go"
 )
 
 // Need access to internals for loss testing.

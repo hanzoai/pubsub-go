@@ -20,8 +20,8 @@ import (
 	"time"
 
 	"github.com/nats-io/nats-server/v2/server"
-	"github.com/hanzoai/pubsub-go"
-	"github.com/hanzoai/pubsub-go/jetstream"
+	"hanzo.ai/pubsub-go"
+	"hanzo.ai/pubsub-go/jetstream"
 )
 
 func TestMessageDetails(t *testing.T) {

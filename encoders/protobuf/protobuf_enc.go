@@ -16,7 +16,7 @@ package protobuf
 import (
 	"errors"
 
-	"github.com/hanzoai/pubsub-go"
+	"hanzo.ai/pubsub-go"
 	"google.golang.org/protobuf/proto"
 )
 

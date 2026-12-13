@@ -20,7 +20,7 @@ import (
 	"net"
 	"time"
 
-	"github.com/hanzoai/pubsub-go"
+	"hanzo.ai/pubsub-go"
 )
 
 // Shows different ways to create a Conn.

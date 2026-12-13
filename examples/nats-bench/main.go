@@ -21,8 +21,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/hanzoai/pubsub-go"
-	"github.com/hanzoai/pubsub-go/bench"
+	"hanzo.ai/pubsub-go"
+	"hanzo.ai/pubsub-go/bench"
 )
 
 // Some sane defaults

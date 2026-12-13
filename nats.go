@@ -44,7 +44,7 @@ import (
 	"github.com/nats-io/nkeys"
 	"github.com/nats-io/nuid"
 
-	"github.com/hanzoai/pubsub-go/util"
+	"hanzo.ai/pubsub-go/util"
 )
 
 // Default Constants

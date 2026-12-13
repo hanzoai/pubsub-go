@@ -17,8 +17,8 @@ import (
 	"log"
 	"strconv"
 
-	"github.com/hanzoai/pubsub-go"
-	"github.com/hanzoai/pubsub-go/micro"
+	"hanzo.ai/pubsub-go"
+	"hanzo.ai/pubsub-go/micro"
 )
 
 type rectangle struct {

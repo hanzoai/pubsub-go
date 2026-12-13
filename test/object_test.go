@@ -27,7 +27,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/pubsub-go"
+	"hanzo.ai/pubsub-go"
 )
 
 func TestObjectBasics(t *testing.T) {

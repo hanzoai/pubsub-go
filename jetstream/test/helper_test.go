@@ -26,8 +26,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/pubsub-go"
-	"github.com/hanzoai/pubsub-go/jetstream"
+	"hanzo.ai/pubsub-go"
+	"hanzo.ai/pubsub-go/jetstream"
 	"github.com/nats-io/nats-server/v2/server"
 
 	natsserver "github.com/nats-io/nats-server/v2/test"

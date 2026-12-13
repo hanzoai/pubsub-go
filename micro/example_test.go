@@ -19,8 +19,8 @@ import (
 	"log"
 	"reflect"
 
-	"github.com/hanzoai/pubsub-go"
-	"github.com/hanzoai/pubsub-go/micro"
+	"hanzo.ai/pubsub-go"
+	"hanzo.ai/pubsub-go/micro"
 )
 
 func ExampleAddService() {

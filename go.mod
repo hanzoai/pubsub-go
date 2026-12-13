@@ -1,4 +1,4 @@
-module github.com/hanzoai/pubsub-go
+module hanzo.ai/pubsub-go
 
 go 1.27.1
 
