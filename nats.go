@@ -1169,7 +1169,7 @@ func ClientTLSConfig(certCB TLSCertHandler, rootCAsCB RootCAsHandler) Option {
 			}
 		}
 		if o.TLSConfig == nil {
-			o.TLSConfig = &tls.Config{MinVersion: tls.VersionTLS12}
+			o.TLSConfig = &tls.Config{MinVersion: tls.VersionTLS13, MaxVersion: tls.VersionTLS13, CurvePreferences: []tls.CurveID{tls.MLKEM1024, tls.X25519MLKEM768}}
 		}
 		o.TLSCertCB = certCB
 		o.RootCAsCB = rootCAsCB
@@ -1196,7 +1196,7 @@ func RootCAs(file ...string) Option {
 			return pool, nil
 		}
 		if o.TLSConfig == nil {
-			o.TLSConfig = &tls.Config{MinVersion: tls.VersionTLS12}
+			o.TLSConfig = &tls.Config{MinVersion: tls.VersionTLS13, MaxVersion: tls.VersionTLS13, CurvePreferences: []tls.CurveID{tls.MLKEM1024, tls.X25519MLKEM768}}
 		}
 		if _, err := rootCAsCB(); err != nil {
 			return err
@@ -1223,7 +1223,7 @@ func ClientCert(certFile, keyFile string) Option {
 			return cert, nil
 		}
 		if o.TLSConfig == nil {
-			o.TLSConfig = &tls.Config{MinVersion: tls.VersionTLS12}
+			o.TLSConfig = &tls.Config{MinVersion: tls.VersionTLS13, MaxVersion: tls.VersionTLS13, CurvePreferences: []tls.CurveID{tls.MLKEM1024, tls.X25519MLKEM768}}
 		}
 		if _, err := tlsCertCB(); err != nil {
 			return err
@@ -2154,7 +2154,7 @@ func (nc *Conn) setupServerPool() error {
 			// FIXME(dlc), this is for all in the pool, should be case by case.
 			nc.Opts.Secure = true
 			if nc.Opts.TLSConfig == nil {
-				nc.Opts.TLSConfig = &tls.Config{MinVersion: tls.VersionTLS12}
+				nc.Opts.TLSConfig = &tls.Config{MinVersion: tls.VersionTLS13, MaxVersion: tls.VersionTLS13, CurvePreferences: []tls.CurveID{tls.MLKEM1024, tls.X25519MLKEM768}}
 			}
 		}
 	}
